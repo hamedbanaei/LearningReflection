@@ -23,13 +23,13 @@ public class Person:object
 	[System.ComponentModel.DisplayName("ثبت نام در تور")]
 	public string RegisterInTour()
 	{
-		return ($"{Name} sleeped.");
+		return ($"{Name} registered in a tour.");
 	}
 
 	[System.ComponentModel.DisplayName("مسافرت رفتن")]
-	public string Travel(string destination)
+	public string Travel()
 	{
-		return ($"{Name} starts a trip to {destination}");
+		return ($"{Name} starts a trip.");
 	}
 
 	[System.ComponentModel.DisplayName("استراحت کردن")]
