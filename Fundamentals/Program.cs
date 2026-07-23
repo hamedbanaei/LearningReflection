@@ -34,4 +34,9 @@ foreach (var property in typObjectType.GetProperties())
 	System.Console.WriteLine(oBuilder.ToString());
 }
 
-// ...
+Utilities.WriteEmptyLines(3);
+
+// Using Reflection for Default Value
+System.Console.WriteLine(oPerson.ShowInfo());
+
+Utilities.WriteEmptyLines(3);

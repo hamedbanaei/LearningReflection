@@ -54,14 +54,14 @@ public partial class MainForm : Form
 
 	private void btnInvokeAction_Click(object sender, EventArgs e)
 	{
-		var InvokedMethod =
+		var SelectedMethod =
 			_person
 			.GetType()
 			.GetMethods()
 			.Where(m => m.Name == cmbActions.SelectedValue)
 			.FirstOrDefault();
 
-		var result = InvokedMethod.Invoke(_person, null);
+		var result = SelectedMethod.Invoke(_person, null);
 
 		MessageBox.Show(result.ToString());
 	}
